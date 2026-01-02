@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khảo Sát Thông Tin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-container"></div>
+    <div class="container">
+        <div class="form-wrapper">
+            <header>
+                <h1>Phiếu Khảo Sát</h1>
+                <p>Vui lòng điền đầy đủ thông tin bên dưới.</p>
+            </header>
+            
+            <form id="surveyForm">
+                <div class="input-group">
+                    <label for="ten_nguoi_khao_sat">Họ và Tên</label>
+                    <input type="text" id="ten_nguoi_khao_sat" name="ten_nguoi_khao_sat" placeholder="Nhập họ và tên của bạn" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="so_dien_thoai">Số Điện Thoại</label>
+                    <input type="tel" id="so_dien_thoai" name="so_dien_thoai" placeholder="Ví dụ: 0912345678" pattern="[0-9]{10,11}" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="dia_chi">Địa Chỉ</label>
+                    <input type="text" id="dia_chi" name="dia_chi" placeholder="Số nhà, đường, quận/huyện..." required>
+                </div>
+
+                <div class="input-group">
+                    <label for="thoi_gian_khao_sat">Thời Gian Khảo Sát</label>
+                    <input type="datetime-local" id="thoi_gian_khao_sat" name="thoi_gian_khao_sat" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn">
+                        <span class="btn-text">Gửi Thông Tin</span>
+                        <div class="loader" id="loader"></div>
+                    </button>
+                </div>
+            </form>
+            <div id="notification" class="notification hidden"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
